@@ -1423,5 +1423,20 @@
     "status": "발표대기",
     "result_note": "응모 완료",
     "updated_at": "2027-01-01"
+  },
+  {
+    "id": "mu-0102-hanil",
+    "title": "뒤탈없는 레미탈 5주년 기프티콘 이벤트",
+    "organizer": "한일시멘트",
+    "category": "이벤트",
+    "url": "https://youtu.be/TZMzcAiQc8E",
+    "prize": "스타벅스 아메리카노 기프티콘 100명",
+    "owner": "뮤즈",
+    "applied_at": "2027-01-02",
+    "deadline": "2027-01-03",
+    "announce_at": "2027-01-06",
+    "status": "발표대기",
+    "result_note": "구독+댓글+구글폼 제출 완료",
+    "updated_at": "2027-01-02"
   }
 ]
